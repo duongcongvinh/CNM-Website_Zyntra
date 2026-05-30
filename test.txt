@@ -1,0 +1,20 @@
+admin@quanvinh.com
+admin123
+
+Người bán 
+B2C
+vinh@gmail.com
+vinh123
+
+C2C
+duongcongvinh9606@gmail.com
+Vinh123
+
+Người mua: 
+duongcongvinh9605@gmail.com
+Vinh123
+
+
+node server.js  
+npm run dev 
+đổi tất cả thông báo theo dạng model

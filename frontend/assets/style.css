@@ -1,0 +1,78 @@
+/* Custom Styles for Zyntra Theme */
+body {
+    font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #f3f4f6; /* Lighter gray */
+}
+
+/* Modern Header Gradient */
+.brand-header {
+    background: linear-gradient(135deg, #2563eb, #4f46e5); /* Blue to Indigo */
+}
+
+.brand-color {
+    color: #4f46e5;
+}
+
+.brand-bg {
+    background-color: #4f46e5;
+}
+
+/* Product Card */
+.product-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    border: 1px solid transparent;
+    border-radius: 8px; /* Softer rounded corners than Shopee */
+}
+
+.product-card:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    border-color: #a5b4fc; /* light indigo */
+    transform: translateY(-3px);
+}
+
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    line-clamp: 2;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    word-wrap: break-word;
+}
+
+/* Modern Discount Tag */
+.discount-tag {
+    background-color: #ef4444; /* Red for urgency */
+    color: white;
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 2px 8px;
+    border-radius: 999px; /* Pill shape */
+    font-weight: bold;
+    font-size: 11px;
+    box-shadow: 0 2px 4px rgba(239, 68, 68, 0.4);
+}
+
+/* Brand Mall Tag */
+.mall-tag {
+    background: linear-gradient(90deg, #f59e0b, #ea580c); /* Golden/Orange for premium */
+    color: #fff;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    vertical-align: text-bottom;
+    margin-right: 6px;
+    box-shadow: 0 1px 2px rgba(234, 88, 12, 0.3);
+}
+
+/* Hide scrollbar for category list */
+.hide-scroll, .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+.hide-scroll::-webkit-scrollbar, .no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
